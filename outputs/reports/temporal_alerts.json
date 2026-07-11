@@ -1,0 +1,222 @@
+[
+  {
+    "hotel_id":"H034",
+    "hotel_name":"Hotel del Vista, London",
+    "aspect":"service",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":-0.486,
+    "direction":"decline",
+    "latest_mentions":33,
+    "previous_mentions":33
+  },
+  {
+    "hotel_id":"H008",
+    "hotel_name":"The Royal Orchid, Sydney",
+    "aspect":"service",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":-0.437,
+    "direction":"decline",
+    "latest_mentions":15,
+    "previous_mentions":16
+  },
+  {
+    "hotel_id":"H101",
+    "hotel_name":"The Meridian Court, Sydney",
+    "aspect":"spa_wellness",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":-0.417,
+    "direction":"decline",
+    "latest_mentions":20,
+    "previous_mentions":28
+  },
+  {
+    "hotel_id":"H113",
+    "hotel_name":"The Park Harbour, Dubai",
+    "aspect":"quietness",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":-0.394,
+    "direction":"decline",
+    "latest_mentions":12,
+    "previous_mentions":22
+  },
+  {
+    "hotel_id":"H047",
+    "hotel_name":"The Boulevard Vista, London",
+    "aspect":"business_wifi",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":-0.344,
+    "direction":"decline",
+    "latest_mentions":50,
+    "previous_mentions":38
+  },
+  {
+    "hotel_id":"H115",
+    "hotel_name":"The Heights, Barcelona",
+    "aspect":"luxury",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":-0.337,
+    "direction":"decline",
+    "latest_mentions":17,
+    "previous_mentions":22
+  },
+  {
+    "hotel_id":"H004",
+    "hotel_name":"The Meridian Vista, Tokyo",
+    "aspect":"beach_access",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":-0.311,
+    "direction":"decline",
+    "latest_mentions":43,
+    "previous_mentions":36
+  },
+  {
+    "hotel_id":"H034",
+    "hotel_name":"Hotel del Vista, London",
+    "aspect":"value",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":-0.301,
+    "direction":"decline",
+    "latest_mentions":22,
+    "previous_mentions":45
+  },
+  {
+    "hotel_id":"H049",
+    "hotel_name":"The Boulevard Riverside, Cape Town",
+    "aspect":"beach_access",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.302,
+    "direction":"improvement",
+    "latest_mentions":24,
+    "previous_mentions":14
+  },
+  {
+    "hotel_id":"H037",
+    "hotel_name":"Hotel Lantern, Barcelona",
+    "aspect":"beach_access",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.302,
+    "direction":"improvement",
+    "latest_mentions":19,
+    "previous_mentions":13
+  },
+  {
+    "hotel_id":"H056",
+    "hotel_name":"The Grand Heights, Bali",
+    "aspect":"accessibility",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.319,
+    "direction":"improvement",
+    "latest_mentions":19,
+    "previous_mentions":17
+  },
+  {
+    "hotel_id":"H037",
+    "hotel_name":"Hotel Lantern, Barcelona",
+    "aspect":"quietness",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.342,
+    "direction":"improvement",
+    "latest_mentions":12,
+    "previous_mentions":15
+  },
+  {
+    "hotel_id":"H045",
+    "hotel_name":"The Boulevard Orchid, Paris",
+    "aspect":"value",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.357,
+    "direction":"improvement",
+    "latest_mentions":27,
+    "previous_mentions":22
+  },
+  {
+    "hotel_id":"H034",
+    "hotel_name":"Hotel del Vista, London",
+    "aspect":"location_central",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.38,
+    "direction":"improvement",
+    "latest_mentions":40,
+    "previous_mentions":34
+  },
+  {
+    "hotel_id":"H103",
+    "hotel_name":"The Boulevard Heights, Paris",
+    "aspect":"accessibility",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.406,
+    "direction":"improvement",
+    "latest_mentions":19,
+    "previous_mentions":20
+  },
+  {
+    "hotel_id":"H056",
+    "hotel_name":"The Grand Heights, Bali",
+    "aspect":"location_central",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.406,
+    "direction":"improvement",
+    "latest_mentions":16,
+    "previous_mentions":13
+  },
+  {
+    "hotel_id":"H044",
+    "hotel_name":"Hotel del Aurora, San Francisco",
+    "aspect":"location_central",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.429,
+    "direction":"improvement",
+    "latest_mentions":25,
+    "previous_mentions":18
+  },
+  {
+    "hotel_id":"H044",
+    "hotel_name":"Hotel del Aurora, San Francisco",
+    "aspect":"local_culture",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.467,
+    "direction":"improvement",
+    "latest_mentions":23,
+    "previous_mentions":22
+  },
+  {
+    "hotel_id":"H023",
+    "hotel_name":"The Park Continental, Lima",
+    "aspect":"value",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.483,
+    "direction":"improvement",
+    "latest_mentions":23,
+    "previous_mentions":15
+  },
+  {
+    "hotel_id":"H053",
+    "hotel_name":"Hotel Aurora, San Francisco",
+    "aspect":"spa_wellness",
+    "latest_quarter":"2025Q4",
+    "previous_quarter":"2025Q3",
+    "delta":0.514,
+    "direction":"improvement",
+    "latest_mentions":10,
+    "previous_mentions":11
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "model_name": "staylens-semantic-mini",
+  "architecture": "1-layer BERT sentence encoder",
+  "embedding_dimension": 32,
+  "training_examples": 1320,
+  "aspects": 15,
+  "epochs": 12,
+  "seed": 17,
+  "external_download_required": false
+}

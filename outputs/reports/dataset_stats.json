@@ -1,0 +1,26 @@
+{
+  "reviews": 50000,
+  "hotels": 120,
+  "profiles": 50,
+  "date_min": "2024-01-01",
+  "date_max": "2025-12-31",
+  "aspect_observations": 91439,
+  "aspect_lexicon_entries": 75,
+  "temporal_alerts": 20,
+  "missing_traveler_type": 30091,
+  "missing_traveler_type_pct": 60.18,
+  "semantic": {
+    "backend": "SentenceTransformers and FAISS",
+    "model": "staylens-semantic-mini",
+    "embedding_dimension": 32,
+    "indexed_sentence_templates": 75,
+    "indexed_observations": 91439,
+    "index_type": "FAISS IndexFlatIP"
+  },
+  "nlp_stack": {
+    "spacy": "3.8.7",
+    "nltk": "3.9.1",
+    "sentence_splitter": "spaCy sentencizer",
+    "query_normalizer": "NLTK RegexpTokenizer and PorterStemmer"
+  }
+}

@@ -1,0 +1,2398 @@
+[
+  {
+    "profile_id": "P01",
+    "archetype": "solo_female_culture",
+    "desired_dims": [
+      "safety",
+      "location_central",
+      "local_culture",
+      "service",
+      "quietness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H116",
+        "hotel_name": "Hotel Riverside, Mexico City",
+        "hotel_category": "5-star",
+        "score": 4.022
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H093",
+        "hotel_name": "Hotel Harbour, Seoul",
+        "hotel_category": "5-star",
+        "score": 3.976
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 3.907
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.798
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H044",
+        "hotel_name": "Hotel del Aurora, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.79
+      }
+    ]
+  },
+  {
+    "profile_id": "P02",
+    "archetype": "business",
+    "desired_dims": [
+      "business_wifi",
+      "quietness",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 3.929
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.911
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.899
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.838
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.769
+      }
+    ]
+  },
+  {
+    "profile_id": "P03",
+    "archetype": "family",
+    "desired_dims": [
+      "family_facilities",
+      "cleanliness",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 4.159
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.092
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H093",
+        "hotel_name": "Hotel Harbour, Seoul",
+        "hotel_category": "5-star",
+        "score": 3.81
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.793
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H114",
+        "hotel_name": "Casa Solana, Rome",
+        "hotel_category": "5-star",
+        "score": 3.681
+      }
+    ]
+  },
+  {
+    "profile_id": "P04",
+    "archetype": "romantic",
+    "desired_dims": [
+      "spa_wellness",
+      "service",
+      "quietness",
+      "luxury",
+      "dining"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.261
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.202
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.708
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.704
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.696
+      }
+    ]
+  },
+  {
+    "profile_id": "P05",
+    "archetype": "budget",
+    "desired_dims": [
+      "value",
+      "local_culture",
+      "nightlife",
+      "location_central"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 4.087
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 4.023
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H012",
+        "hotel_name": "The Grand Lantern, London",
+        "hotel_category": "5-star",
+        "score": 3.899
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H002",
+        "hotel_name": "Hotel Belmont, Singapore",
+        "hotel_category": "4-star",
+        "score": 3.865
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H046",
+        "hotel_name": "The Regent Harbour, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.854
+      }
+    ]
+  },
+  {
+    "profile_id": "P06",
+    "archetype": "luxury",
+    "desired_dims": [
+      "luxury",
+      "service",
+      "spa_wellness",
+      "quietness",
+      "dining"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.311
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.276
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.91
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H051",
+        "hotel_name": "Casa Harbour, Istanbul",
+        "hotel_category": "5-star",
+        "score": 3.828
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H117",
+        "hotel_name": "The Grand Continental, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.762
+      }
+    ]
+  },
+  {
+    "profile_id": "P07",
+    "archetype": "culinary",
+    "desired_dims": [
+      "dining",
+      "local_culture",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H117",
+        "hotel_name": "The Grand Continental, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.934
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H012",
+        "hotel_name": "The Grand Lantern, London",
+        "hotel_category": "5-star",
+        "score": 3.91
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.872
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 3.849
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H083",
+        "hotel_name": "The Garden, San Francisco",
+        "hotel_category": "5-star",
+        "score": 3.835
+      }
+    ]
+  },
+  {
+    "profile_id": "P08",
+    "archetype": "accessibility",
+    "desired_dims": [
+      "accessibility",
+      "service",
+      "location_central",
+      "safety",
+      "quietness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 4.082
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.836
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H051",
+        "hotel_name": "Casa Harbour, Istanbul",
+        "hotel_category": "5-star",
+        "score": 3.834
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H116",
+        "hotel_name": "Hotel Riverside, Mexico City",
+        "hotel_category": "5-star",
+        "score": 3.795
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H015",
+        "hotel_name": "The Grand Magnolia, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.76
+      }
+    ]
+  },
+  {
+    "profile_id": "P09",
+    "archetype": "beach",
+    "desired_dims": [
+      "beach_access",
+      "spa_wellness",
+      "dining",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.976
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 3.853
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H046",
+        "hotel_name": "The Regent Harbour, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.847
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.808
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H002",
+        "hotel_name": "Hotel Belmont, Singapore",
+        "hotel_category": "4-star",
+        "score": 3.767
+      }
+    ]
+  },
+  {
+    "profile_id": "P10",
+    "archetype": "remote_worker",
+    "desired_dims": [
+      "business_wifi",
+      "quietness",
+      "value",
+      "location_central",
+      "cleanliness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 4.023
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 4.001
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.912
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.824
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.822
+      }
+    ]
+  },
+  {
+    "profile_id": "P11",
+    "archetype": "group_nightlife",
+    "desired_dims": [
+      "nightlife",
+      "location_central",
+      "value",
+      "dining",
+      "local_culture"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.918
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H023",
+        "hotel_name": "The Park Continental, Lima",
+        "hotel_category": "5-star",
+        "score": 3.759
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.752
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H038",
+        "hotel_name": "Casa Heights, Paris",
+        "hotel_category": "3-star",
+        "score": 3.74
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 3.715
+      }
+    ]
+  },
+  {
+    "profile_id": "P12",
+    "archetype": "wellness",
+    "desired_dims": [
+      "spa_wellness",
+      "cleanliness",
+      "quietness",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.277
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.005
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.95
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.869
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H030",
+        "hotel_name": "The Onyx, Lima",
+        "hotel_category": "5-star",
+        "score": 3.819
+      }
+    ]
+  },
+  {
+    "profile_id": "P13",
+    "archetype": "solo_female_culture",
+    "desired_dims": [
+      "safety",
+      "location_central",
+      "local_culture",
+      "service",
+      "quietness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H116",
+        "hotel_name": "Hotel Riverside, Mexico City",
+        "hotel_category": "5-star",
+        "score": 4.022
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H093",
+        "hotel_name": "Hotel Harbour, Seoul",
+        "hotel_category": "5-star",
+        "score": 3.976
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 3.907
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.798
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H044",
+        "hotel_name": "Hotel del Aurora, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.789
+      }
+    ]
+  },
+  {
+    "profile_id": "P14",
+    "archetype": "business",
+    "desired_dims": [
+      "business_wifi",
+      "quietness",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 3.929
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.893
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.839
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.827
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.756
+      }
+    ]
+  },
+  {
+    "profile_id": "P15",
+    "archetype": "family",
+    "desired_dims": [
+      "family_facilities",
+      "cleanliness",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 4.16
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.094
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H093",
+        "hotel_name": "Hotel Harbour, Seoul",
+        "hotel_category": "5-star",
+        "score": 3.81
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.793
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H114",
+        "hotel_name": "Casa Solana, Rome",
+        "hotel_category": "5-star",
+        "score": 3.681
+      }
+    ]
+  },
+  {
+    "profile_id": "P16",
+    "archetype": "romantic",
+    "desired_dims": [
+      "spa_wellness",
+      "service",
+      "quietness",
+      "luxury",
+      "dining"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.261
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.202
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.71
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.705
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.695
+      }
+    ]
+  },
+  {
+    "profile_id": "P17",
+    "archetype": "budget",
+    "desired_dims": [
+      "value",
+      "local_culture",
+      "nightlife",
+      "location_central"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 4.086
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 4.022
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H012",
+        "hotel_name": "The Grand Lantern, London",
+        "hotel_category": "5-star",
+        "score": 3.899
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H002",
+        "hotel_name": "Hotel Belmont, Singapore",
+        "hotel_category": "4-star",
+        "score": 3.865
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H046",
+        "hotel_name": "The Regent Harbour, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.853
+      }
+    ]
+  },
+  {
+    "profile_id": "P18",
+    "archetype": "luxury",
+    "desired_dims": [
+      "luxury",
+      "service",
+      "spa_wellness",
+      "quietness",
+      "dining"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.312
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.277
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.91
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H051",
+        "hotel_name": "Casa Harbour, Istanbul",
+        "hotel_category": "5-star",
+        "score": 3.827
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H117",
+        "hotel_name": "The Grand Continental, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.761
+      }
+    ]
+  },
+  {
+    "profile_id": "P19",
+    "archetype": "culinary",
+    "desired_dims": [
+      "dining",
+      "local_culture",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H117",
+        "hotel_name": "The Grand Continental, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.934
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H012",
+        "hotel_name": "The Grand Lantern, London",
+        "hotel_category": "5-star",
+        "score": 3.91
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.872
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 3.849
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H083",
+        "hotel_name": "The Garden, San Francisco",
+        "hotel_category": "5-star",
+        "score": 3.835
+      }
+    ]
+  },
+  {
+    "profile_id": "P20",
+    "archetype": "accessibility",
+    "desired_dims": [
+      "accessibility",
+      "service",
+      "location_central",
+      "safety",
+      "quietness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 4.082
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.836
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H051",
+        "hotel_name": "Casa Harbour, Istanbul",
+        "hotel_category": "5-star",
+        "score": 3.834
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H116",
+        "hotel_name": "Hotel Riverside, Mexico City",
+        "hotel_category": "5-star",
+        "score": 3.795
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H015",
+        "hotel_name": "The Grand Magnolia, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.759
+      }
+    ]
+  },
+  {
+    "profile_id": "P21",
+    "archetype": "beach",
+    "desired_dims": [
+      "beach_access",
+      "spa_wellness",
+      "dining",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.958
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H046",
+        "hotel_name": "The Regent Harbour, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.846
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.8
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H002",
+        "hotel_name": "Hotel Belmont, Singapore",
+        "hotel_category": "4-star",
+        "score": 3.762
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.734
+      }
+    ]
+  },
+  {
+    "profile_id": "P22",
+    "archetype": "remote_worker",
+    "desired_dims": [
+      "business_wifi",
+      "quietness",
+      "value",
+      "location_central",
+      "cleanliness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 4.038
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.998
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.827
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.794
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.76
+      }
+    ]
+  },
+  {
+    "profile_id": "P23",
+    "archetype": "group_nightlife",
+    "desired_dims": [
+      "nightlife",
+      "location_central",
+      "value",
+      "dining",
+      "local_culture"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.919
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H023",
+        "hotel_name": "The Park Continental, Lima",
+        "hotel_category": "5-star",
+        "score": 3.764
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.754
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H038",
+        "hotel_name": "Casa Heights, Paris",
+        "hotel_category": "3-star",
+        "score": 3.741
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 3.718
+      }
+    ]
+  },
+  {
+    "profile_id": "P24",
+    "archetype": "wellness",
+    "desired_dims": [
+      "spa_wellness",
+      "cleanliness",
+      "quietness",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.276
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.005
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.958
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.87
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H030",
+        "hotel_name": "The Onyx, Lima",
+        "hotel_category": "5-star",
+        "score": 3.818
+      }
+    ]
+  },
+  {
+    "profile_id": "P25",
+    "archetype": "solo_female_culture",
+    "desired_dims": [
+      "safety",
+      "location_central",
+      "local_culture",
+      "service",
+      "quietness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H116",
+        "hotel_name": "Hotel Riverside, Mexico City",
+        "hotel_category": "5-star",
+        "score": 4.022
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H093",
+        "hotel_name": "Hotel Harbour, Seoul",
+        "hotel_category": "5-star",
+        "score": 3.976
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 3.907
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.798
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H044",
+        "hotel_name": "Hotel del Aurora, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.791
+      }
+    ]
+  },
+  {
+    "profile_id": "P26",
+    "archetype": "business",
+    "desired_dims": [
+      "business_wifi",
+      "quietness",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 3.932
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.929
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.899
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.84
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.771
+      }
+    ]
+  },
+  {
+    "profile_id": "P27",
+    "archetype": "family",
+    "desired_dims": [
+      "family_facilities",
+      "cleanliness",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 4.16
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.092
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H093",
+        "hotel_name": "Hotel Harbour, Seoul",
+        "hotel_category": "5-star",
+        "score": 3.81
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.794
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H114",
+        "hotel_name": "Casa Solana, Rome",
+        "hotel_category": "5-star",
+        "score": 3.681
+      }
+    ]
+  },
+  {
+    "profile_id": "P28",
+    "archetype": "romantic",
+    "desired_dims": [
+      "spa_wellness",
+      "service",
+      "quietness",
+      "luxury",
+      "dining"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.261
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.202
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.71
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.705
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.695
+      }
+    ]
+  },
+  {
+    "profile_id": "P29",
+    "archetype": "budget",
+    "desired_dims": [
+      "value",
+      "local_culture",
+      "nightlife",
+      "location_central"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 4.087
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 4.023
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H012",
+        "hotel_name": "The Grand Lantern, London",
+        "hotel_category": "5-star",
+        "score": 3.899
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H002",
+        "hotel_name": "Hotel Belmont, Singapore",
+        "hotel_category": "4-star",
+        "score": 3.865
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H046",
+        "hotel_name": "The Regent Harbour, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.854
+      }
+    ]
+  },
+  {
+    "profile_id": "P30",
+    "archetype": "luxury",
+    "desired_dims": [
+      "luxury",
+      "service",
+      "spa_wellness",
+      "quietness",
+      "dining"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.312
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.277
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.911
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H051",
+        "hotel_name": "Casa Harbour, Istanbul",
+        "hotel_category": "5-star",
+        "score": 3.833
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H117",
+        "hotel_name": "The Grand Continental, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.76
+      }
+    ]
+  },
+  {
+    "profile_id": "P31",
+    "archetype": "culinary",
+    "desired_dims": [
+      "dining",
+      "local_culture",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H117",
+        "hotel_name": "The Grand Continental, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.939
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H012",
+        "hotel_name": "The Grand Lantern, London",
+        "hotel_category": "5-star",
+        "score": 3.911
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.874
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 3.849
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H083",
+        "hotel_name": "The Garden, San Francisco",
+        "hotel_category": "5-star",
+        "score": 3.837
+      }
+    ]
+  },
+  {
+    "profile_id": "P32",
+    "archetype": "accessibility",
+    "desired_dims": [
+      "accessibility",
+      "service",
+      "location_central",
+      "safety",
+      "quietness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 4.082
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.837
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H051",
+        "hotel_name": "Casa Harbour, Istanbul",
+        "hotel_category": "5-star",
+        "score": 3.834
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H116",
+        "hotel_name": "Hotel Riverside, Mexico City",
+        "hotel_category": "5-star",
+        "score": 3.795
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H015",
+        "hotel_name": "The Grand Magnolia, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.76
+      }
+    ]
+  },
+  {
+    "profile_id": "P33",
+    "archetype": "beach",
+    "desired_dims": [
+      "beach_access",
+      "spa_wellness",
+      "dining",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.977
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 3.853
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H046",
+        "hotel_name": "The Regent Harbour, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.847
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.808
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H002",
+        "hotel_name": "Hotel Belmont, Singapore",
+        "hotel_category": "4-star",
+        "score": 3.767
+      }
+    ]
+  },
+  {
+    "profile_id": "P34",
+    "archetype": "remote_worker",
+    "desired_dims": [
+      "business_wifi",
+      "quietness",
+      "value",
+      "location_central",
+      "cleanliness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 4.033
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.995
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.825
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.801
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.754
+      }
+    ]
+  },
+  {
+    "profile_id": "P35",
+    "archetype": "group_nightlife",
+    "desired_dims": [
+      "nightlife",
+      "location_central",
+      "value",
+      "dining",
+      "local_culture"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.919
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.775
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H023",
+        "hotel_name": "The Park Continental, Lima",
+        "hotel_category": "5-star",
+        "score": 3.754
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.753
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H038",
+        "hotel_name": "Casa Heights, Paris",
+        "hotel_category": "3-star",
+        "score": 3.733
+      }
+    ]
+  },
+  {
+    "profile_id": "P36",
+    "archetype": "wellness",
+    "desired_dims": [
+      "spa_wellness",
+      "cleanliness",
+      "quietness",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.277
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.005
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.964
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.87
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H030",
+        "hotel_name": "The Onyx, Lima",
+        "hotel_category": "5-star",
+        "score": 3.819
+      }
+    ]
+  },
+  {
+    "profile_id": "P37",
+    "archetype": "solo_female_culture",
+    "desired_dims": [
+      "safety",
+      "location_central",
+      "local_culture",
+      "service",
+      "quietness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H116",
+        "hotel_name": "Hotel Riverside, Mexico City",
+        "hotel_category": "5-star",
+        "score": 4.022
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H093",
+        "hotel_name": "Hotel Harbour, Seoul",
+        "hotel_category": "5-star",
+        "score": 3.976
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 3.907
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.798
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H044",
+        "hotel_name": "Hotel del Aurora, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.79
+      }
+    ]
+  },
+  {
+    "profile_id": "P38",
+    "archetype": "business",
+    "desired_dims": [
+      "business_wifi",
+      "quietness",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 3.924
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.89
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.837
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.809
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.752
+      }
+    ]
+  },
+  {
+    "profile_id": "P39",
+    "archetype": "family",
+    "desired_dims": [
+      "family_facilities",
+      "cleanliness",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 4.16
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.094
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H093",
+        "hotel_name": "Hotel Harbour, Seoul",
+        "hotel_category": "5-star",
+        "score": 3.811
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.794
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H114",
+        "hotel_name": "Casa Solana, Rome",
+        "hotel_category": "5-star",
+        "score": 3.681
+      }
+    ]
+  },
+  {
+    "profile_id": "P40",
+    "archetype": "romantic",
+    "desired_dims": [
+      "spa_wellness",
+      "service",
+      "quietness",
+      "luxury",
+      "dining"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.261
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.202
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.711
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.706
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.688
+      }
+    ]
+  },
+  {
+    "profile_id": "P41",
+    "archetype": "budget",
+    "desired_dims": [
+      "value",
+      "local_culture",
+      "nightlife",
+      "location_central"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 4.086
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 4.023
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H012",
+        "hotel_name": "The Grand Lantern, London",
+        "hotel_category": "5-star",
+        "score": 3.899
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H002",
+        "hotel_name": "Hotel Belmont, Singapore",
+        "hotel_category": "4-star",
+        "score": 3.865
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H046",
+        "hotel_name": "The Regent Harbour, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.853
+      }
+    ]
+  },
+  {
+    "profile_id": "P42",
+    "archetype": "luxury",
+    "desired_dims": [
+      "luxury",
+      "service",
+      "spa_wellness",
+      "quietness",
+      "dining"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.309
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.276
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.911
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H051",
+        "hotel_name": "Casa Harbour, Istanbul",
+        "hotel_category": "5-star",
+        "score": 3.817
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H117",
+        "hotel_name": "The Grand Continental, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.765
+      }
+    ]
+  },
+  {
+    "profile_id": "P43",
+    "archetype": "culinary",
+    "desired_dims": [
+      "dining",
+      "local_culture",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H117",
+        "hotel_name": "The Grand Continental, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.934
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H012",
+        "hotel_name": "The Grand Lantern, London",
+        "hotel_category": "5-star",
+        "score": 3.91
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.871
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 3.849
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H083",
+        "hotel_name": "The Garden, San Francisco",
+        "hotel_category": "5-star",
+        "score": 3.835
+      }
+    ]
+  },
+  {
+    "profile_id": "P44",
+    "archetype": "accessibility",
+    "desired_dims": [
+      "accessibility",
+      "service",
+      "location_central",
+      "safety",
+      "quietness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 4.081
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.836
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H051",
+        "hotel_name": "Casa Harbour, Istanbul",
+        "hotel_category": "5-star",
+        "score": 3.834
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H116",
+        "hotel_name": "Hotel Riverside, Mexico City",
+        "hotel_category": "5-star",
+        "score": 3.795
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H015",
+        "hotel_name": "The Grand Magnolia, Tokyo",
+        "hotel_category": "4-star",
+        "score": 3.755
+      }
+    ]
+  },
+  {
+    "profile_id": "P45",
+    "archetype": "beach",
+    "desired_dims": [
+      "beach_access",
+      "spa_wellness",
+      "dining",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.959
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H046",
+        "hotel_name": "The Regent Harbour, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.847
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.8
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H002",
+        "hotel_name": "Hotel Belmont, Singapore",
+        "hotel_category": "4-star",
+        "score": 3.762
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.734
+      }
+    ]
+  },
+  {
+    "profile_id": "P46",
+    "archetype": "remote_worker",
+    "desired_dims": [
+      "business_wifi",
+      "quietness",
+      "value",
+      "location_central",
+      "cleanliness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 4.036
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.996
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.826
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H071",
+        "hotel_name": "The Belmont, Seoul",
+        "hotel_category": "4-star",
+        "score": 3.802
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.757
+      }
+    ]
+  },
+  {
+    "profile_id": "P47",
+    "archetype": "group_nightlife",
+    "desired_dims": [
+      "nightlife",
+      "location_central",
+      "value",
+      "dining",
+      "local_culture"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H070",
+        "hotel_name": "Casa Atrium, Sydney",
+        "hotel_category": "5-star",
+        "score": 3.92
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.789
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H023",
+        "hotel_name": "The Park Continental, Lima",
+        "hotel_category": "5-star",
+        "score": 3.757
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.755
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H038",
+        "hotel_name": "Casa Heights, Paris",
+        "hotel_category": "3-star",
+        "score": 3.737
+      }
+    ]
+  },
+  {
+    "profile_id": "P48",
+    "archetype": "wellness",
+    "desired_dims": [
+      "spa_wellness",
+      "cleanliness",
+      "quietness",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H075",
+        "hotel_name": "The Grand Harbour, Barcelona",
+        "hotel_category": "5-star",
+        "score": 4.282
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H006",
+        "hotel_name": "Hotel Vista, London",
+        "hotel_category": "5-star",
+        "score": 4.005
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.904
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.869
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H030",
+        "hotel_name": "The Onyx, Lima",
+        "hotel_category": "5-star",
+        "score": 3.824
+      }
+    ]
+  },
+  {
+    "profile_id": "P49",
+    "archetype": "solo_female_culture",
+    "desired_dims": [
+      "safety",
+      "location_central",
+      "local_culture",
+      "service",
+      "quietness"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H116",
+        "hotel_name": "Hotel Riverside, Mexico City",
+        "hotel_category": "5-star",
+        "score": 4.022
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H093",
+        "hotel_name": "Hotel Harbour, Seoul",
+        "hotel_category": "5-star",
+        "score": 3.976
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H011",
+        "hotel_name": "The Orchid, Bangkok",
+        "hotel_category": "4-star",
+        "score": 3.907
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.798
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H044",
+        "hotel_name": "Hotel del Aurora, San Francisco",
+        "hotel_category": "4-star",
+        "score": 3.79
+      }
+    ]
+  },
+  {
+    "profile_id": "P50",
+    "archetype": "business",
+    "desired_dims": [
+      "business_wifi",
+      "quietness",
+      "location_central",
+      "service",
+      "value"
+    ],
+    "top_hotels": [
+      {
+        "rank": 1,
+        "hotel_id": "H027",
+        "hotel_name": "Hotel Magnolia, Cape Town",
+        "hotel_category": "5-star",
+        "score": 3.926
+      },
+      {
+        "rank": 2,
+        "hotel_id": "H089",
+        "hotel_name": "The Regent Heights, Lisbon",
+        "hotel_category": "5-star",
+        "score": 3.921
+      },
+      {
+        "rank": 3,
+        "hotel_id": "H009",
+        "hotel_name": "The Boulevard Verde, Lisbon",
+        "hotel_category": "4-star",
+        "score": 3.899
+      },
+      {
+        "rank": 4,
+        "hotel_id": "H073",
+        "hotel_name": "The Royal Lumiere, Istanbul",
+        "hotel_category": "4-star",
+        "score": 3.837
+      },
+      {
+        "rank": 5,
+        "hotel_id": "H054",
+        "hotel_name": "The Park Riverside, Barcelona",
+        "hotel_category": "5-star",
+        "score": 3.77
+      }
+    ]
+  }
+]

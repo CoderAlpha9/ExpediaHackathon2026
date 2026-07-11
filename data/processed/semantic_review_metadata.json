@@ -1,0 +1,527 @@
+[
+  {
+    "sentence": "Not accessible \u2014 no ramps and the lift didn't reach all floors.",
+    "aspect": "accessibility",
+    "sentiment": -1,
+    "observation_count": 1029,
+    "verified_count": 838
+  },
+  {
+    "sentence": "Step-heavy layout made it very difficult with reduced mobility.",
+    "aspect": "accessibility",
+    "sentiment": -1,
+    "observation_count": 965,
+    "verified_count": 798
+  },
+  {
+    "sentence": "Excellent accessibility \u2014 wide doorways, roll-in shower, and helpful staff.",
+    "aspect": "accessibility",
+    "sentiment": 1,
+    "observation_count": 1296,
+    "verified_count": 1054
+  },
+  {
+    "sentence": "Fully step-free with a spacious, well-designed accessible room.",
+    "aspect": "accessibility",
+    "sentiment": 1,
+    "observation_count": 1338,
+    "verified_count": 1089
+  },
+  {
+    "sentence": "Getting around was easy with my wheelchair; ramps and lifts everywhere.",
+    "aspect": "accessibility",
+    "sentiment": 1,
+    "observation_count": 1299,
+    "verified_count": 1061
+  },
+  {
+    "sentence": "No real beach access \u2014 just a rocky shore you couldn't use.",
+    "aspect": "beach_access",
+    "sentiment": -1,
+    "observation_count": 679,
+    "verified_count": 549
+  },
+  {
+    "sentence": "The beach was a 20-minute drive away, not 'on the beach' as advertised.",
+    "aspect": "beach_access",
+    "sentiment": -1,
+    "observation_count": 714,
+    "verified_count": 593
+  },
+  {
+    "sentence": "Direct beach access made the whole stay feel like a proper getaway.",
+    "aspect": "beach_access",
+    "sentiment": 1,
+    "observation_count": 1286,
+    "verified_count": 1056
+  },
+  {
+    "sentence": "Just steps from a beautiful stretch of beach with loungers ready.",
+    "aspect": "beach_access",
+    "sentiment": 1,
+    "observation_count": 1318,
+    "verified_count": 1093
+  },
+  {
+    "sentence": "Woke up to the sea every morning \u2014 the beachfront setting was perfect.",
+    "aspect": "beach_access",
+    "sentiment": 1,
+    "observation_count": 1264,
+    "verified_count": 1018
+  },
+  {
+    "sentence": "No proper workspace and the internet was far too slow for business.",
+    "aspect": "business_wifi",
+    "sentiment": -1,
+    "observation_count": 1312,
+    "verified_count": 1066
+  },
+  {
+    "sentence": "WiFi kept dropping during calls, which was frustrating for work.",
+    "aspect": "business_wifi",
+    "sentiment": -1,
+    "observation_count": 1283,
+    "verified_count": 1073
+  },
+  {
+    "sentence": "Great setup for business travel: fast reliable internet and a proper desk.",
+    "aspect": "business_wifi",
+    "sentiment": 1,
+    "observation_count": 1499,
+    "verified_count": 1219
+  },
+  {
+    "sentence": "Meeting rooms were well-equipped and the WiFi was rock solid for video calls.",
+    "aspect": "business_wifi",
+    "sentiment": 1,
+    "observation_count": 1478,
+    "verified_count": 1220
+  },
+  {
+    "sentence": "The business center and conference facilities were excellent, ideal for work trips.",
+    "aspect": "business_wifi",
+    "sentiment": 1,
+    "observation_count": 1499,
+    "verified_count": 1254
+  },
+  {
+    "sentence": "Housekeeping was inconsistent and the carpets looked grubby.",
+    "aspect": "cleanliness",
+    "sentiment": -1,
+    "observation_count": 1238,
+    "verified_count": 1014
+  },
+  {
+    "sentence": "Room wasn't clean on arrival \u2014 found hair in the bathroom.",
+    "aspect": "cleanliness",
+    "sentiment": -1,
+    "observation_count": 1286,
+    "verified_count": 1081
+  },
+  {
+    "sentence": "Everything was sparkling clean, clearly very well maintained.",
+    "aspect": "cleanliness",
+    "sentiment": 1,
+    "observation_count": 1330,
+    "verified_count": 1088
+  },
+  {
+    "sentence": "Housekeeping was impeccable; the room was fresh every single day.",
+    "aspect": "cleanliness",
+    "sentiment": 1,
+    "observation_count": 1273,
+    "verified_count": 1044
+  },
+  {
+    "sentence": "Spotlessly clean room and an immaculate bathroom.",
+    "aspect": "cleanliness",
+    "sentiment": 1,
+    "observation_count": 1408,
+    "verified_count": 1182
+  },
+  {
+    "sentence": "The restaurant was disappointing and the menu was very limited.",
+    "aspect": "dining",
+    "sentiment": -1,
+    "observation_count": 906,
+    "verified_count": 734
+  },
+  {
+    "sentence": "On-site restaurant was a highlight \u2014 beautifully prepared local dishes.",
+    "aspect": "dining",
+    "sentiment": 1,
+    "observation_count": 1170,
+    "verified_count": 970
+  },
+  {
+    "sentence": "Outstanding dining; we never felt the need to eat elsewhere.",
+    "aspect": "dining",
+    "sentiment": 1,
+    "observation_count": 1115,
+    "verified_count": 910
+  },
+  {
+    "sentence": "The breakfast spread was extensive and genuinely delicious.",
+    "aspect": "dining",
+    "sentiment": 1,
+    "observation_count": 1153,
+    "verified_count": 935
+  },
+  {
+    "sentence": "Cramped rooms and nothing for the little ones to do.",
+    "aspect": "family_facilities",
+    "sentiment": -1,
+    "observation_count": 1197,
+    "verified_count": 999
+  },
+  {
+    "sentence": "Not great for kids \u2014 no facilities and the staff seemed annoyed by children.",
+    "aspect": "family_facilities",
+    "sentiment": -1,
+    "observation_count": 1185,
+    "verified_count": 993
+  },
+  {
+    "sentence": "Fantastic for families \u2014 connecting rooms, a kids' club, and high chairs at breakfast.",
+    "aspect": "family_facilities",
+    "sentiment": 1,
+    "observation_count": 957,
+    "verified_count": 786
+  },
+  {
+    "sentence": "Plenty for children to do and the family suite had loads of space.",
+    "aspect": "family_facilities",
+    "sentiment": 1,
+    "observation_count": 1050,
+    "verified_count": 839
+  },
+  {
+    "sentence": "The kids loved the pool and the staff were wonderful with our toddler.",
+    "aspect": "family_facilities",
+    "sentiment": 1,
+    "observation_count": 1024,
+    "verified_count": 839
+  },
+  {
+    "sentence": "Felt like a generic tourist zone with no local character at all.",
+    "aspect": "local_culture",
+    "sentiment": -1,
+    "observation_count": 1114,
+    "verified_count": 896
+  },
+  {
+    "sentence": "Very touristy strip; hard to find anything authentic or local nearby.",
+    "aspect": "local_culture",
+    "sentiment": -1,
+    "observation_count": 1105,
+    "verified_count": 901
+  },
+  {
+    "sentence": "Great base for experiencing the real culture \u2014 artisans and street food all around.",
+    "aspect": "local_culture",
+    "sentiment": 1,
+    "observation_count": 1487,
+    "verified_count": 1210
+  },
+  {
+    "sentence": "Loved that it sat in a genuine local neighborhood, not a tourist bubble.",
+    "aspect": "local_culture",
+    "sentiment": 1,
+    "observation_count": 1537,
+    "verified_count": 1272
+  },
+  {
+    "sentence": "Steps away from authentic local markets and family-run eateries.",
+    "aspect": "local_culture",
+    "sentiment": 1,
+    "observation_count": 1433,
+    "verified_count": 1165
+  },
+  {
+    "sentence": "Felt quite isolated \u2014 nothing within walking distance.",
+    "aspect": "location_central",
+    "sentiment": -1,
+    "observation_count": 756,
+    "verified_count": 616
+  },
+  {
+    "sentence": "The location was far from everything and required long, expensive taxi rides.",
+    "aspect": "location_central",
+    "sentiment": -1,
+    "observation_count": 790,
+    "verified_count": 627
+  },
+  {
+    "sentence": "Perfect central location, walking distance to all the main sights.",
+    "aspect": "location_central",
+    "sentiment": 1,
+    "observation_count": 1273,
+    "verified_count": 1036
+  },
+  {
+    "sentence": "Right in the heart of the city, so easy to get everywhere on foot.",
+    "aspect": "location_central",
+    "sentiment": 1,
+    "observation_count": 1293,
+    "verified_count": 1071
+  },
+  {
+    "sentence": "You can't beat the location \u2014 everything was a short stroll away.",
+    "aspect": "location_central",
+    "sentiment": 1,
+    "observation_count": 1307,
+    "verified_count": 1051
+  },
+  {
+    "sentence": "Called itself five-star but the service felt distinctly mid-range.",
+    "aspect": "luxury",
+    "sentiment": -1,
+    "observation_count": 632,
+    "verified_count": 537
+  },
+  {
+    "sentence": "Didn't live up to its luxury billing at all.",
+    "aspect": "luxury",
+    "sentiment": -1,
+    "observation_count": 609,
+    "verified_count": 494
+  },
+  {
+    "sentence": "Impeccable five-star service, every tiny detail considered.",
+    "aspect": "luxury",
+    "sentiment": 1,
+    "observation_count": 1733,
+    "verified_count": 1444
+  },
+  {
+    "sentence": "Pure luxury from check-in to checkout \u2014 utterly indulgent.",
+    "aspect": "luxury",
+    "sentiment": 1,
+    "observation_count": 1703,
+    "verified_count": 1369
+  },
+  {
+    "sentence": "The level of refinement and personal service was world-class.",
+    "aspect": "luxury",
+    "sentiment": 1,
+    "observation_count": 1781,
+    "verified_count": 1462
+  },
+  {
+    "sentence": "Dead quiet at night with nothing to do in the area.",
+    "aspect": "nightlife",
+    "sentiment": -1,
+    "observation_count": 1646,
+    "verified_count": 1327
+  },
+  {
+    "sentence": "Don't come here for nightlife \u2014 everything shuts early and it's sleepy.",
+    "aspect": "nightlife",
+    "sentiment": -1,
+    "observation_count": 1697,
+    "verified_count": 1385
+  },
+  {
+    "sentence": "Buzzing area after dark with plenty of lively spots within walking distance.",
+    "aspect": "nightlife",
+    "sentiment": 1,
+    "observation_count": 1278,
+    "verified_count": 1052
+  },
+  {
+    "sentence": "Great bars and clubs right around the corner, perfect for a night out.",
+    "aspect": "nightlife",
+    "sentiment": 1,
+    "observation_count": 1286,
+    "verified_count": 1047
+  },
+  {
+    "sentence": "The rooftop bar was packed and fun, and the nightlife nearby was excellent.",
+    "aspect": "nightlife",
+    "sentiment": 1,
+    "observation_count": 1234,
+    "verified_count": 983
+  },
+  {
+    "sentence": "Constant street noise made it hard to sleep.",
+    "aspect": "quietness",
+    "sentiment": -1,
+    "observation_count": 1085,
+    "verified_count": 894
+  },
+  {
+    "sentence": "Room was noisy due to nearby construction and thin walls.",
+    "aspect": "quietness",
+    "sentiment": -1,
+    "observation_count": 1107,
+    "verified_count": 911
+  },
+  {
+    "sentence": "Room was wonderfully peaceful and the blackout curtains were perfect.",
+    "aspect": "quietness",
+    "sentiment": 1,
+    "observation_count": 1035,
+    "verified_count": 852
+  },
+  {
+    "sentence": "Slept beautifully \u2014 very quiet despite being central.",
+    "aspect": "quietness",
+    "sentiment": 1,
+    "observation_count": 1090,
+    "verified_count": 901
+  },
+  {
+    "sentence": "Soundproofing was superb, not a peep from the street.",
+    "aspect": "quietness",
+    "sentiment": 1,
+    "observation_count": 1120,
+    "verified_count": 904
+  },
+  {
+    "sentence": "Poorly lit surroundings made me uneasy walking back at night.",
+    "aspect": "safety",
+    "sentiment": -1,
+    "observation_count": 1030,
+    "verified_count": 865
+  },
+  {
+    "sentence": "The neighborhood felt sketchy after dark and I didn't feel safe coming back alone.",
+    "aspect": "safety",
+    "sentiment": -1,
+    "observation_count": 1043,
+    "verified_count": 877
+  },
+  {
+    "sentence": "As a solo traveler I felt very secure here, both in the hotel and the surrounding streets.",
+    "aspect": "safety",
+    "sentiment": 1,
+    "observation_count": 743,
+    "verified_count": 619
+  },
+  {
+    "sentence": "Felt completely safe walking back alone at night; the area is well-lit and security was attentive.",
+    "aspect": "safety",
+    "sentiment": 1,
+    "observation_count": 696,
+    "verified_count": 582
+  },
+  {
+    "sentence": "Quiet, safe neighborhood \u2014 I never once felt uncomfortable coming back late.",
+    "aspect": "safety",
+    "sentiment": 1,
+    "observation_count": 755,
+    "verified_count": 611
+  },
+  {
+    "sentence": "Front desk was rude and unhelpful whenever we asked for anything.",
+    "aspect": "service",
+    "sentiment": -1,
+    "observation_count": 1264,
+    "verified_count": 1036
+  },
+  {
+    "sentence": "Service was indifferent and slow throughout the stay.",
+    "aspect": "service",
+    "sentiment": -1,
+    "observation_count": 1274,
+    "verified_count": 1037
+  },
+  {
+    "sentence": "Front desk was friendly and incredibly helpful with every request.",
+    "aspect": "service",
+    "sentiment": 1,
+    "observation_count": 1463,
+    "verified_count": 1207
+  },
+  {
+    "sentence": "Staff went above and beyond \u2014 genuinely warm, attentive service throughout.",
+    "aspect": "service",
+    "sentiment": 1,
+    "observation_count": 1353,
+    "verified_count": 1103
+  },
+  {
+    "sentence": "The team remembered our names and anticipated everything we needed.",
+    "aspect": "service",
+    "sentiment": 1,
+    "observation_count": 1391,
+    "verified_count": 1162
+  },
+  {
+    "sentence": "The spa was small and underwhelming for a property of this class.",
+    "aspect": "spa_wellness",
+    "sentiment": -1,
+    "observation_count": 1005,
+    "verified_count": 851
+  },
+  {
+    "sentence": "Wellness facilities were tired and the pool was often closed.",
+    "aspect": "spa_wellness",
+    "sentiment": -1,
+    "observation_count": 1164,
+    "verified_count": 958
+  },
+  {
+    "sentence": "A proper retreat: yoga in the morning and an excellent spa in the afternoon.",
+    "aspect": "spa_wellness",
+    "sentiment": 1,
+    "observation_count": 1460,
+    "verified_count": 1199
+  },
+  {
+    "sentence": "The spa was a highlight \u2014 incredible massages and a serene relaxation pool.",
+    "aspect": "spa_wellness",
+    "sentiment": 1,
+    "observation_count": 1631,
+    "verified_count": 1355
+  },
+  {
+    "sentence": "Wonderful wellness facilities; the sauna and treatments left us completely refreshed.",
+    "aspect": "spa_wellness",
+    "sentiment": 1,
+    "observation_count": 1509,
+    "verified_count": 1243
+  },
+  {
+    "sentence": "Breakfast was overpriced at $45 and surprisingly basic.",
+    "aspect": "value",
+    "sentiment": -1,
+    "observation_count": 871,
+    "verified_count": 723
+  },
+  {
+    "sentence": "Far too expensive for such an average, no-frills experience.",
+    "aspect": "value",
+    "sentiment": -1,
+    "observation_count": 1425,
+    "verified_count": 1182
+  },
+  {
+    "sentence": "Overpriced for what you actually get.",
+    "aspect": "value",
+    "sentiment": -1,
+    "observation_count": 1471,
+    "verified_count": 1198
+  },
+  {
+    "sentence": "Affordable and comfortable, a smart choice for a tighter budget.",
+    "aspect": "value",
+    "sentiment": 1,
+    "observation_count": 1391,
+    "verified_count": 1134
+  },
+  {
+    "sentence": "Excellent value for the price \u2014 far better than I expected for the rate.",
+    "aspect": "value",
+    "sentiment": 1,
+    "observation_count": 1442,
+    "verified_count": 1147
+  },
+  {
+    "sentence": "Great bang for your buck; you really get a lot for what you pay.",
+    "aspect": "value",
+    "sentiment": 1,
+    "observation_count": 1376,
+    "verified_count": 1117
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "sentence": "Not accessible — no ramps and the lift didn't reach all floors.",
+    "aspect": "accessibility",
+    "sentiment": -1,
+    "matched_rule": "lift didn't reach"
+  },
+  {
+    "sentence": "Step-heavy layout made it very difficult with reduced mobility.",
+    "aspect": "accessibility",
+    "sentiment": -1,
+    "matched_rule": "step-heavy layout"
+  },
+  {
+    "sentence": "Excellent accessibility — wide doorways, roll-in shower, and helpful staff.",
+    "aspect": "accessibility",
+    "sentiment": 1,
+    "matched_rule": "roll-in shower"
+  },
+  {
+    "sentence": "Fully step-free with a spacious, well-designed accessible room.",
+    "aspect": "accessibility",
+    "sentiment": 1,
+    "matched_rule": "spacious, well-designed accessible room"
+  },
+  {
+    "sentence": "Getting around was easy with my wheelchair; ramps and lifts everywhere.",
+    "aspect": "accessibility",
+    "sentiment": 1,
+    "matched_rule": "ramps and lifts everywhere"
+  },
+  {
+    "sentence": "No real beach access — just a rocky shore you couldn't use.",
+    "aspect": "beach_access",
+    "sentiment": -1,
+    "matched_rule": "no real beach access"
+  },
+  {
+    "sentence": "The beach was a 20-minute drive away, not 'on the beach' as advertised.",
+    "aspect": "beach_access",
+    "sentiment": -1,
+    "matched_rule": "beach was a 20-minute drive"
+  },
+  {
+    "sentence": "Direct beach access made the whole stay feel like a proper getaway.",
+    "aspect": "beach_access",
+    "sentiment": 1,
+    "matched_rule": "direct beach access"
+  },
+  {
+    "sentence": "Just steps from a beautiful stretch of beach with loungers ready.",
+    "aspect": "beach_access",
+    "sentiment": 1,
+    "matched_rule": "beautiful stretch of beach"
+  },
+  {
+    "sentence": "Woke up to the sea every morning — the beachfront setting was perfect.",
+    "aspect": "beach_access",
+    "sentiment": 1,
+    "matched_rule": "beachfront setting"
+  },
+  {
+    "sentence": "No proper workspace and the internet was far too slow for business.",
+    "aspect": "business_wifi",
+    "sentiment": -1,
+    "matched_rule": "internet was far too slow"
+  },
+  {
+    "sentence": "WiFi kept dropping during calls, which was frustrating for work.",
+    "aspect": "business_wifi",
+    "sentiment": -1,
+    "matched_rule": "wifi kept dropping"
+  },
+  {
+    "sentence": "Great setup for business travel: fast reliable internet and a proper desk.",
+    "aspect": "business_wifi",
+    "sentiment": 1,
+    "matched_rule": "fast reliable internet"
+  },
+  {
+    "sentence": "Meeting rooms were well-equipped and the WiFi was rock solid for video calls.",
+    "aspect": "business_wifi",
+    "sentiment": 1,
+    "matched_rule": "meeting rooms were well-equipped"
+  },
+  {
+    "sentence": "The business center and conference facilities were excellent, ideal for work trips.",
+    "aspect": "business_wifi",
+    "sentiment": 1,
+    "matched_rule": "conference facilities"
+  },
+  {
+    "sentence": "Housekeeping was inconsistent and the carpets looked grubby.",
+    "aspect": "cleanliness",
+    "sentiment": -1,
+    "matched_rule": "housekeeping was inconsistent"
+  },
+  {
+    "sentence": "Room wasn't clean on arrival — found hair in the bathroom.",
+    "aspect": "cleanliness",
+    "sentiment": -1,
+    "matched_rule": "hair in the bathroom"
+  },
+  {
+    "sentence": "Everything was sparkling clean, clearly very well maintained.",
+    "aspect": "cleanliness",
+    "sentiment": 1,
+    "matched_rule": "sparkling clean"
+  },
+  {
+    "sentence": "Housekeeping was impeccable; the room was fresh every single day.",
+    "aspect": "cleanliness",
+    "sentiment": 1,
+    "matched_rule": "housekeeping was impeccable"
+  },
+  {
+    "sentence": "Spotlessly clean room and an immaculate bathroom.",
+    "aspect": "cleanliness",
+    "sentiment": 1,
+    "matched_rule": "immaculate bathroom"
+  },
+  {
+    "sentence": "The restaurant was disappointing and the menu was very limited.",
+    "aspect": "dining",
+    "sentiment": -1,
+    "matched_rule": "restaurant was disappointing"
+  },
+  {
+    "sentence": "On-site restaurant was a highlight — beautifully prepared local dishes.",
+    "aspect": "dining",
+    "sentiment": 1,
+    "matched_rule": "on-site restaurant was a highlight"
+  },
+  {
+    "sentence": "Outstanding dining; we never felt the need to eat elsewhere.",
+    "aspect": "dining",
+    "sentiment": 1,
+    "matched_rule": "never felt the need to eat elsewhere"
+  },
+  {
+    "sentence": "The breakfast spread was extensive and genuinely delicious.",
+    "aspect": "dining",
+    "sentiment": 1,
+    "matched_rule": "breakfast spread was extensive"
+  },
+  {
+    "sentence": "Cramped rooms and nothing for the little ones to do.",
+    "aspect": "family_facilities",
+    "sentiment": -1,
+    "matched_rule": "nothing for the little ones"
+  },
+  {
+    "sentence": "Not great for kids — no facilities and the staff seemed annoyed by children.",
+    "aspect": "family_facilities",
+    "sentiment": -1,
+    "matched_rule": "staff seemed annoyed by children"
+  },
+  {
+    "sentence": "Fantastic for families — connecting rooms, a kids' club, and high chairs at breakfast.",
+    "aspect": "family_facilities",
+    "sentiment": 1,
+    "matched_rule": "connecting rooms"
+  },
+  {
+    "sentence": "Plenty for children to do and the family suite had loads of space.",
+    "aspect": "family_facilities",
+    "sentiment": 1,
+    "matched_rule": "plenty for children"
+  },
+  {
+    "sentence": "The kids loved the pool and the staff were wonderful with our toddler.",
+    "aspect": "family_facilities",
+    "sentiment": 1,
+    "matched_rule": "wonderful with our toddler"
+  },
+  {
+    "sentence": "Felt like a generic tourist zone with no local character at all.",
+    "aspect": "local_culture",
+    "sentiment": -1,
+    "matched_rule": "generic tourist zone"
+  },
+  {
+    "sentence": "Very touristy strip; hard to find anything authentic or local nearby.",
+    "aspect": "local_culture",
+    "sentiment": -1,
+    "matched_rule": "hard to find anything authentic"
+  },
+  {
+    "sentence": "Great base for experiencing the real culture — artisans and street food all around.",
+    "aspect": "local_culture",
+    "sentiment": 1,
+    "matched_rule": "artisans and street food"
+  },
+  {
+    "sentence": "Loved that it sat in a genuine local neighborhood, not a tourist bubble.",
+    "aspect": "local_culture",
+    "sentiment": 1,
+    "matched_rule": "genuine local neighborhood"
+  },
+  {
+    "sentence": "Steps away from authentic local markets and family-run eateries.",
+    "aspect": "local_culture",
+    "sentiment": 1,
+    "matched_rule": "authentic local markets"
+  },
+  {
+    "sentence": "Felt quite isolated — nothing within walking distance.",
+    "aspect": "location_central",
+    "sentiment": -1,
+    "matched_rule": "nothing within walking distance"
+  },
+  {
+    "sentence": "The location was far from everything and required long, expensive taxi rides.",
+    "aspect": "location_central",
+    "sentiment": -1,
+    "matched_rule": "long, expensive taxi"
+  },
+  {
+    "sentence": "Perfect central location, walking distance to all the main sights.",
+    "aspect": "location_central",
+    "sentiment": 1,
+    "matched_rule": "perfect central location"
+  },
+  {
+    "sentence": "Right in the heart of the city, so easy to get everywhere on foot.",
+    "aspect": "location_central",
+    "sentiment": 1,
+    "matched_rule": "heart of the city"
+  },
+  {
+    "sentence": "You can't beat the location — everything was a short stroll away.",
+    "aspect": "location_central",
+    "sentiment": 1,
+    "matched_rule": "short stroll away"
+  },
+  {
+    "sentence": "Called itself five-star but the service felt distinctly mid-range.",
+    "aspect": "luxury",
+    "sentiment": -1,
+    "matched_rule": "called itself five-star"
+  },
+  {
+    "sentence": "Didn't live up to its luxury billing at all.",
+    "aspect": "luxury",
+    "sentiment": -1,
+    "matched_rule": "didn't live up"
+  },
+  {
+    "sentence": "Impeccable five-star service, every tiny detail considered.",
+    "aspect": "luxury",
+    "sentiment": 1,
+    "matched_rule": "impeccable five-star service"
+  },
+  {
+    "sentence": "Pure luxury from check-in to checkout — utterly indulgent.",
+    "aspect": "luxury",
+    "sentiment": 1,
+    "matched_rule": "utterly indulgent"
+  },
+  {
+    "sentence": "The level of refinement and personal service was world-class.",
+    "aspect": "luxury",
+    "sentiment": 1,
+    "matched_rule": "refinement and personal service"
+  },
+  {
+    "sentence": "Dead quiet at night with nothing to do in the area.",
+    "aspect": "nightlife",
+    "sentiment": -1,
+    "matched_rule": "nothing to do in the area"
+  },
+  {
+    "sentence": "Don't come here for nightlife — everything shuts early and it's sleepy.",
+    "aspect": "nightlife",
+    "sentiment": -1,
+    "matched_rule": "don't come here for nightlife"
+  },
+  {
+    "sentence": "Buzzing area after dark with plenty of lively spots within walking distance.",
+    "aspect": "nightlife",
+    "sentiment": 1,
+    "matched_rule": "buzzing area after dark"
+  },
+  {
+    "sentence": "Great bars and clubs right around the corner, perfect for a night out.",
+    "aspect": "nightlife",
+    "sentiment": 1,
+    "matched_rule": "great bars and clubs"
+  },
+  {
+    "sentence": "The rooftop bar was packed and fun, and the nightlife nearby was excellent.",
+    "aspect": "nightlife",
+    "sentiment": 1,
+    "matched_rule": "nightlife nearby was excellent"
+  },
+  {
+    "sentence": "Constant street noise made it hard to sleep.",
+    "aspect": "quietness",
+    "sentiment": -1,
+    "matched_rule": "constant street noise"
+  },
+  {
+    "sentence": "Room was noisy due to nearby construction and thin walls.",
+    "aspect": "quietness",
+    "sentiment": -1,
+    "matched_rule": "nearby construction"
+  },
+  {
+    "sentence": "Room was wonderfully peaceful and the blackout curtains were perfect.",
+    "aspect": "quietness",
+    "sentiment": 1,
+    "matched_rule": "wonderfully peaceful"
+  },
+  {
+    "sentence": "Slept beautifully — very quiet despite being central.",
+    "aspect": "quietness",
+    "sentiment": 1,
+    "matched_rule": "slept beautifully"
+  },
+  {
+    "sentence": "Soundproofing was superb, not a peep from the street.",
+    "aspect": "quietness",
+    "sentiment": 1,
+    "matched_rule": "soundproofing was superb"
+  },
+  {
+    "sentence": "Poorly lit surroundings made me uneasy walking back at night.",
+    "aspect": "safety",
+    "sentiment": -1,
+    "matched_rule": "poorly lit surroundings"
+  },
+  {
+    "sentence": "The neighborhood felt sketchy after dark and I didn't feel safe coming back alone.",
+    "aspect": "safety",
+    "sentiment": -1,
+    "matched_rule": "sketchy after dark"
+  },
+  {
+    "sentence": "As a solo traveler I felt very secure here, both in the hotel and the surrounding streets.",
+    "aspect": "safety",
+    "sentiment": 1,
+    "matched_rule": "very secure here"
+  },
+  {
+    "sentence": "Felt completely safe walking back alone at night; the area is well-lit and security was attentive.",
+    "aspect": "safety",
+    "sentiment": 1,
+    "matched_rule": "felt completely safe"
+  },
+  {
+    "sentence": "Quiet, safe neighborhood — I never once felt uncomfortable coming back late.",
+    "aspect": "safety",
+    "sentiment": 1,
+    "matched_rule": "quiet, safe neighborhood"
+  },
+  {
+    "sentence": "Front desk was rude and unhelpful whenever we asked for anything.",
+    "aspect": "service",
+    "sentiment": -1,
+    "matched_rule": "front desk was rude"
+  },
+  {
+    "sentence": "Service was indifferent and slow throughout the stay.",
+    "aspect": "service",
+    "sentiment": -1,
+    "matched_rule": "service was indifferent"
+  },
+  {
+    "sentence": "Front desk was friendly and incredibly helpful with every request.",
+    "aspect": "service",
+    "sentiment": 1,
+    "matched_rule": "front desk was friendly"
+  },
+  {
+    "sentence": "Staff went above and beyond — genuinely warm, attentive service throughout.",
+    "aspect": "service",
+    "sentiment": 1,
+    "matched_rule": "staff went above and beyond"
+  },
+  {
+    "sentence": "The team remembered our names and anticipated everything we needed.",
+    "aspect": "service",
+    "sentiment": 1,
+    "matched_rule": "team remembered our names"
+  },
+  {
+    "sentence": "The spa was small and underwhelming for a property of this class.",
+    "aspect": "spa_wellness",
+    "sentiment": -1,
+    "matched_rule": "spa was small"
+  },
+  {
+    "sentence": "Wellness facilities were tired and the pool was often closed.",
+    "aspect": "spa_wellness",
+    "sentiment": -1,
+    "matched_rule": "wellness facilities were tired"
+  },
+  {
+    "sentence": "A proper retreat: yoga in the morning and an excellent spa in the afternoon.",
+    "aspect": "spa_wellness",
+    "sentiment": 1,
+    "matched_rule": "yoga in the morning"
+  },
+  {
+    "sentence": "The spa was a highlight — incredible massages and a serene relaxation pool.",
+    "aspect": "spa_wellness",
+    "sentiment": 1,
+    "matched_rule": "serene relaxation pool"
+  },
+  {
+    "sentence": "Wonderful wellness facilities; the sauna and treatments left us completely refreshed.",
+    "aspect": "spa_wellness",
+    "sentiment": 1,
+    "matched_rule": "treatments left us completely refreshed"
+  },
+  {
+    "sentence": "Breakfast was overpriced at $45 and surprisingly basic.",
+    "aspect": "value",
+    "sentiment": -1,
+    "matched_rule": "breakfast was overpriced"
+  },
+  {
+    "sentence": "Far too expensive for such an average, no-frills experience.",
+    "aspect": "value",
+    "sentiment": -1,
+    "matched_rule": "average, no-frills"
+  },
+  {
+    "sentence": "Overpriced for what you actually get.",
+    "aspect": "value",
+    "sentiment": -1,
+    "matched_rule": "overpriced"
+  },
+  {
+    "sentence": "Affordable and comfortable, a smart choice for a tighter budget.",
+    "aspect": "value",
+    "sentiment": 1,
+    "matched_rule": "smart choice for a tighter budget"
+  },
+  {
+    "sentence": "Excellent value for the price — far better than I expected for the rate.",
+    "aspect": "value",
+    "sentiment": 1,
+    "matched_rule": "excellent value"
+  },
+  {
+    "sentence": "Great bang for your buck; you really get a lot for what you pay.",
+    "aspect": "value",
+    "sentiment": 1,
+    "matched_rule": "great bang for your buck"
+  }
+]
